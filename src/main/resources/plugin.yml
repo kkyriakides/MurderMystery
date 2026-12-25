@@ -1,0 +1,19 @@
+name: MurderMystery
+version: '1.0.0'
+main: dev.chlats.murdermystery.MurderMysteryPlugin
+api-version: '1.20'
+description: A simple Murder Mystery plugin for Minecraft.
+commands:
+  murdermystery:
+    description: Murder Mystery commands
+    usage: /<command> <arena> <list|create|join|leave|start>
+    aliases: [mm, mmd]
+    permission: murdermystery.use
+    permission-message: You do not have permission to use this command.
+permissions:
+  murdermystery.use:
+    default: true
+  murdermystery.forcestart:
+    default: op
+  murdermystery.forcestop:
+    default: op
